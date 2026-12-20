@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiskrim Chubby Lolly Kelantan | Sejuk-sejuk manis, sekali rasa mesti nak lagi!</title>
+    <meta name="description" content="Aiskrim Chubby Lolly Kelantan di Pasar Guntung, Pasir Puteh. 18 pilihan perisa sedap berkrim harga RM1.00 sahaja. Best Seller Musang King RM1.50. Order via WhatsApp!">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍦</text></svg>">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Aiskrim Chubby Lolly Kelantan | Sejuk-sejuk manis, sekali rasa mesti nak lagi!">
+    <meta property="og:description" content="Ais krim viral di Pasar Guntung, Pasir Puteh. Semua perisa RM1.00, Musang King RM1.50. Order pantas melalui WhatsApp!">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/musang king.jpg">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        chubbyPink: '#FF3366',
+                        chubbyYellow: '#FFD700',
+                        chubbyGreen: '#10B981',
+                        chubbyDarkGreen: '#065F46',
+                        chubbyCream: '#FFFDF9',
+                        chubbyBrown: '#451A03'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Fredoka', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FFFDF9;
+            color: #1E293B;
+            padding-bottom: 70px; /* Space for mobile bottom nav */
+        }
+        h1, h2, h3, h4, h5, h6, .font-heading {
+            font-family: 'Fredoka', sans-serif;
+        }
+        .pulse-whatsapp {
+            animation: pulse-wa 2s infinite;
+        }
+        @keyframes pulse-wa {
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { box-shadow: 0 0 0 12px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+        .float-slow {
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        @media (min-width: 768px) {
+            body { padding-bottom: 0; }
+        }
+    </style>
+</head>
+<body class="bg-chubbyCream text-slate-800 antialiased selection:bg-pink-500 selection:text-white">
+
+    <!-- Announcement Bar -->
+    <div class="bg-gradient-to-r from-pink-600 via-purple-600 to-indigo-600 text-white text-xs md:text-sm font-semibold py-2 px-4 text-center sticky top-0 z-50 shadow-md flex items-center justify-center gap-3 overflow-hidden">
+        <span class="inline-block animate-pulse">🍦</span>
+        <span>Semua perisa RM1.00</span>
+        <span class="text-yellow-300">|</span>
+        <span>👑 Musang King RM1.50</span>
+        <span class="text-yellow-300">|</span>
+        <span>🚚 Delivery Kelantan & Besut</span>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-[33px] md:top-[37px] z-40 border-b border-pink-100 transition-all shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 group" aria-label="Chubby Lolly Kelantan Laman Utama">
+                <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-pink-500 to-yellow-400 flex items-center justify-center text-white text-xl shadow-md group-hover:rotate-6 transition-transform">
+                    🍦
+                </div>
+                <div>
+                    <span class="font-heading text-lg md:text-xl font-bold tracking-tight text-slate-900 block leading-tight">CHUBBY LOLLY</span>
+                    <span class="text-[10px] font-extrabold text-pink-600 tracking-widest uppercase block">KELANTAN</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6 font-semibold text-sm text-slate-600" aria-label="Navigasi Utama">
+                <a href="#perisa" class="hover:text-pink-600 transition-colors">Perisa</a>
+                <a href="#best-seller" class="hover:text-pink-600 transition-colors">Best Seller</a>
+                <a href="#lokasi" class="hover:text-pink-600 transition-colors">Lokasi</a>
+                <a href="#delivery" class="hover:text-pink-600 transition-colors">Delivery</a>
+                <a href="#ulasan" class="hover:text-pink-600 transition-colors">Ulasan</a>
+                <a href="#galeri" class="hover:text-pink-600 transition-colors">Galeri</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <button onclick="openCartModal()" aria-label="Buka Troli Pesanan" class="relative bg-pink-50 hover:bg-pink-100 text-pink-600 px-4 py-2 rounded-xl font-bold text-sm flex items-center gap-2 border border-pink-200 transition-all shadow-sm">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    <span class="hidden sm:inline">Troli</span>
+                    <span id="cart-badge" class="absolute -top-2 -right-2 bg-pink-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-extrabold shadow">0</span>
+                </button>
+
+                <a href="https://wa.me/601154173760?text=Assalamualaikum,%20saya%20nak%20tanya%20pasal%20Aiskrim%20Chubby%20Lolly%20😊" target="_blank" rel="noopener noreferrer" aria-label="Hubungi WhatsApp" class="hidden sm:inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-xl font-bold text-sm shadow-md transition-all">
+                    <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i> WhatsApp
+                </a>
+
+                <button id="menu-btn" aria-label="Buka Menu Mudah Alih" class="md:hidden text-slate-700 p-2 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-pink-100 px-6 py-4 space-y-3 shadow-xl transition-all duration-300">
+            <a href="#perisa" class="block font-semibold text-slate-700 hover:text-pink-600 py-1">Perisa</a>
+            <a href="#best-seller" class="block font-semibold text-slate-700 hover:text-pink-600 py-1">Best Seller</a>
+            <a href="#lokasi" class="block font-semibold text-slate-700 hover:text-pink-600 py-1">Lokasi</a>
+            <a href="#delivery" class="block font-semibold text-slate-700 hover:text-pink-600 py-1">Delivery</a>
+            <a href="#ulasan" class="block font-semibold text-slate-700 hover:text-pink-600 py-1">Ulasan</a>
+            <a href="#galeri" class="block font-semibold text-slate-700 hover:text-pink-600 py-1">Galeri</a>
+            <a href="https://wa.me/601154173760?text=Assalamualaikum,%20saya%20nak%20tanya%20pasal%20Aiskrim%20Chubby%20Lolly%20😊" target="_blank" rel="noopener noreferrer" class="w-full text-center block bg-emerald-500 text-white py-2.5 rounded-xl font-bold shadow-md mt-2">
+                <i class="fa-brands fa-whatsapp mr-1" aria-hidden="true"></i> WhatsApp Kami
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative overflow-hidden pt-12 pb-16 md:pt-20 md:pb-24 bg-gradient-to-b from-pink-50/60 via-chubbyCream to-chubbyCream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-pink-100 text-pink-700 px-4 py-1.5 rounded-full font-bold text-xs md:text-sm tracking-wide shadow-sm">
+                        <span>📍</span> Pasar Guntung, Pasir Puteh, Kelantan
+                    </div>
+                    <h1 class="font-heading text-4xl sm:text-6xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
+                        AISKRIM CHUBBY LOLLY <span class="bg-gradient-to-r from-pink-600 via-purple-600 to-amber-500 bg-clip-text text-transparent">KELANTAN</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto lg:mx-0 font-medium italic">
+                        "Sejuk-sejuk manis, sekali rasa mesti nak lagi!"
+                    </p>
+
+                    <!-- Price Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <div class="bg-white border-2 border-pink-200 px-5 py-3 rounded-2xl shadow-sm text-center">
+                            <span class="block text-xs font-bold text-slate-400 uppercase">Semua Perisa Biasa</span>
+                            <span class="font-heading text-2xl font-extrabold text-pink-600">RM 1.00</span>
+                        </div>
+                        <div class="bg-amber-50 border-2 border-amber-300 px-5 py-3 rounded-2xl shadow-sm text-center">
+                            <span class="block text-xs font-bold text-amber-700 uppercase">Musang King 👑</span>
+                            <span class="font-heading text-2xl font-extrabold text-amber-600">RM 1.50</span>
+                        </div>
+                    </div>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#perisa" class="w-full sm:w-auto bg-pink-600 hover:bg-pink-700 text-white text-base font-bold px-8 py-4 rounded-2xl shadow-lg shadow-pink-600/30 flex items-center justify-center gap-2 transition-all hover:scale-105">
+                            <i class="fa-solid fa-ice-cream" aria-hidden="true"></i> Lihat Perisa
+                        </a>
+                        <a href="https://wa.me/601154173760?text=Assalamualaikum,%20saya%20nak%20order%20Aiskrim%20Chubby%20Lolly%20sekarang!%20😊" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-white text-base font-bold px-8 py-4 rounded-2xl shadow-lg shadow-emerald-500/30 flex items-center justify-center gap-2 transition-all hover:scale-105">
+                            <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i> Order Sekarang
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md float-slow">
+                        <div class="absolute -inset-2 bg-gradient-to-tr from-pink-500 via-yellow-400 to-purple-500 rounded-3xl blur-lg opacity-30"></div>
+                        <div class="relative bg-white p-3 rounded-3xl shadow-2xl border-4 border-white overflow-hidden">
+                            <img src="images/musang king.jpg" alt="Aiskrim Chubby Lolly Kelantan di Pasar Guntung" class="w-full h-80 sm:h-96 object-cover rounded-2xl" onerror="this.onerror=null;this.src='images/coki.jpg';">
+                            <div class="absolute bottom-6 left-6 right-6 bg-slate-900/80 backdrop-blur-md p-4 rounded-2xl text-white text-center">
+                                <p class="font-heading font-bold text-lg text-yellow-300">Aiskrim Chubby Lolly Kelantan</p>
+                                <p class="text-xs text-pink-200">Pasar Guntung, Pasir Puteh</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. QUICK INFO -->
+    <section class="py-8 bg-white border-y border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div class="p-4 rounded-2xl bg-pink-50 border border-pink-100 flex flex-col items-center justify-center">
+                    <div class="text-3xl mb-1">🍦</div>
+                    <h3 class="font-heading font-bold text-slate-900 text-base">18 Pilihan Perisa</h3>
+                    <p class="text-xs text-slate-500 font-medium">Pelbagai pilihan untuk semua</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-yellow-50 border border-yellow-100 flex flex-col items-center justify-center">
+                    <div class="text-3xl mb-1">💰</div>
+                    <h3 class="font-heading font-bold text-slate-900 text-base">Harga Serendah RM1.00</h3>
+                    <p class="text-xs text-slate-500 font-medium">Perisa biasa jimat berbaloi</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 flex flex-col items-center justify-center">
+                    <div class="text-3xl mb-1">👑</div>
+                    <h3 class="font-heading font-bold text-slate-900 text-base">Musang King RM1.50</h3>
+                    <p class="text-xs text-slate-600 font-medium">Durian sebenar best seller</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-100 flex flex-col items-center justify-center">
+                    <div class="text-3xl mb-1">🚚</div>
+                    <h3 class="font-heading font-bold text-slate-900 text-base">Delivery Kelantan & Besut</h3>
+                    <p class="text-xs text-slate-500 font-medium">Penghantaran sampai depan rumah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAKTU OPERASI + KAEDAH BAYARAN -->
+    <section class="py-10 bg-chubbyCream border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Waktu Operasi -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-pink-100 flex items-center justify-center text-pink-600 text-lg">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-slate-900">Waktu Operasi</h3>
+                    </div>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between items-center py-2 border-b border-slate-100">
+                            <span class="font-medium text-slate-700">Isnin – Ahad</span>
+                            <span class="font-bold text-pink-600">10:00 pagi – 10:00 malam</span>
+                        </div>
+                        <p class="text-xs text-slate-500 pt-2">* Waktu tertakluk kepada perubahan semasa cuti umum atau cuaca buruk.</p>
+                    </div>
+                </div>
+
+                <!-- Kaedah Bayaran -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 flex items-center justify-center text-emerald-600 text-lg">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-slate-900">Kaedah Bayaran</h3>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="flex items-center gap-2 bg-slate-50 rounded-xl px-3 py-2.5 border border-slate-100">
+                            <span class="text-lg">💵</span>
+                            <span class="text-sm font-bold text-slate-800">Tunai</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-slate-50 rounded-xl px-3 py-2.5 border border-slate-100">
+                            <span class="text-lg">📱</span>
+                            <span class="text-sm font-bold text-slate-800">QR Pay</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-slate-50 rounded-xl px-3 py-2.5 border border-slate-100">
+                            <span class="text-lg">🏦</span>
+                            <span class="text-sm font-bold text-slate-800">Transfer Bank</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-slate-50 rounded-xl px-3 py-2.5 border border-slate-100">
+                            <span class="text-lg">💳</span>
+                            <span class="text-sm font-bold text-slate-800">E-Wallet</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. BEST SELLER SECTION -->
+    <section id="best-seller" class="py-16 bg-gradient-to-b from-slate-900 via-chubbyDarkGreen to-slate-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#F59E0B_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                    <span class="bg-yellow-400 text-slate-900 font-extrabold px-4 py-1.5 rounded-full text-xs uppercase tracking-wider">👑 BEST SELLER</span>
+                    <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-yellow-300">AISKRIM MUSANG KING</h2>
+                    <p class="text-slate-200 text-base sm:text-lg leading-relaxed">
+                        "Dibuat menggunakan durian Musang King sebenar." Rasa isi durian yang lemak manis, pekat dan asli di setiap gigitan!
+                    </p>
+                    <div class="flex items-center justify-center lg:justify-start gap-4">
+                        <div class="text-3xl font-heading font-extrabold text-yellow-400">RM 1.50 <span class="text-xs text-slate-300 font-normal">/ batang</span></div>
+                    </div>
+                    <div class="pt-2">
+                        <button onclick="addMusangKingToCart()" class="bg-yellow-400 hover:bg-yellow-500 text-slate-900 font-extrabold text-lg px-8 py-4 rounded-2xl shadow-xl flex items-center justify-center gap-3 transition-all hover:scale-105 mx-auto lg:mx-0">
+                            <i class="fa-solid fa-cart-plus" aria-hidden="true"></i> + Tambah ke Troli
+                        </button>
+                    </div>
+                </div>
+                <div class="lg:col-span-6 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <div class="absolute -inset-2 bg-gradient-to-r from-yellow-400 to-amber-600 rounded-3xl blur-xl opacity-40"></div>
+                        <div class="relative bg-slate-800 p-4 rounded-3xl border-2 border-yellow-500/50 shadow-2xl">
+                            <img src="images/musang king.jpg" alt="Aiskrim Musang King Chubby Lolly - Best Seller" class="w-full h-80 object-cover rounded-2xl" onerror="this.onerror=null;this.src='images/coki.jpg';">
+                            <div class="mt-4 text-center">
+                                <span class="bg-yellow-400/20 text-yellow-300 text-xs font-bold px-3 py-1 rounded-full border border-yellow-400/30">100% Durian Musang King Asli</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. "TAK TAHU NAK PILIH?" CATEGORY QUICK JUMPS -->
+    <section class="py-12 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="font-heading font-bold text-xl text-slate-900 mb-6">TAK TAHU NAK PILIH?</h3>
+            <div class="flex flex-wrap justify-center gap-3">
+                <button onclick="filterByCategory('Coklat')" class="bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-900 font-bold px-5 py-2.5 rounded-2xl text-sm transition-all shadow-sm">
+                    🍫 Coklat
+                </button>
+                <button onclick="filterByCategory('Buah')" class="bg-pink-50 hover:bg-pink-100 border border-pink-200 text-pink-900 font-bold px-5 py-2.5 rounded-2xl text-sm transition-all shadow-sm">
+                    🍓 Buah
+                </button>
+                <button onclick="filterByCategory('Milky')" class="bg-blue-50 hover:bg-blue-100 border border-blue-200 text-blue-900 font-bold px-5 py-2.5 rounded-2xl text-sm transition-all shadow-sm">
+                    🥛 Milky
+                </button>
+                <button onclick="filterByCategory('Masam & Fresh')" class="bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 font-bold px-5 py-2.5 rounded-2xl text-sm transition-all shadow-sm">
+                    🍋 Masam & Fresh
+                </button>
+                <button onclick="filterByCategory('Special')" class="bg-purple-50 hover:bg-purple-100 border border-purple-200 text-purple-900 font-bold px-5 py-2.5 rounded-2xl text-sm transition-all shadow-sm">
+                    👑 Special
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3 & 4. PRODUCT MENU, SEARCH & FILTER -->
+    <section id="perisa" class="py-16 bg-chubbyCream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-pink-600 font-bold text-sm tracking-wider uppercase bg-pink-100 px-3 py-1 rounded-full">Menu Pilihan</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">PILIH PERISA</h2>
+                <p class="text-slate-600 mt-2 font-medium">Cari perisa kesukaan anda di bawah dan terus masukkan ke troli.</p>
+            </div>
+
+            <!-- Search and Filter Controls -->
+            <div class="max-w-3xl mx-auto mb-10 space-y-4">
+                <!-- Search Bar -->
+                <div class="relative">
+                    <span class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    </span>
+                    <input type="text" id="search-input" oninput="handleSearchAndFilter()" placeholder="Cari perisa... (Contoh: Oreo, Coki, Mango...)" class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-white border border-slate-200 shadow-sm focus:outline-none focus:ring-2 focus:ring-pink-500 font-medium text-slate-800 text-sm">
+                </div>
+
+                <!-- Category Filters -->
+                <div id="filter-buttons" class="flex flex-wrap justify-center gap-2">
+                    <button onclick="setCategoryFilter('Semua')" class="filter-btn active-filter bg-pink-600 text-white px-5 py-2 rounded-xl text-xs font-bold shadow transition-all">Semua</button>
+                    <button onclick="setCategoryFilter('Coklat')" class="filter-btn bg-white text-slate-700 border border-slate-200 px-5 py-2 rounded-xl text-xs font-bold shadow-sm hover:bg-pink-50 transition-all">Coklat</button>
+                    <button onclick="setCategoryFilter('Buah')" class="filter-btn bg-white text-slate-700 border border-slate-200 px-5 py-2 rounded-xl text-xs font-bold shadow-sm hover:bg-pink-50 transition-all">Buah</button>
+                    <button onclick="setCategoryFilter('Milky')" class="filter-btn bg-white text-slate-700 border border-slate-200 px-5 py-2 rounded-xl text-xs font-bold shadow-sm hover:bg-pink-50 transition-all">Milky</button>
+                    <button onclick="setCategoryFilter('Masam & Fresh')" class="filter-btn bg-white text-slate-700 border border-slate-200 px-5 py-2 rounded-xl text-xs font-bold shadow-sm hover:bg-pink-50 transition-all">Masam & Fresh</button>
+                    <button onclick="setCategoryFilter('Special')" class="filter-btn bg-white text-slate-700 border border-slate-200 px-5 py-2 rounded-xl text-xs font-bold shadow-sm hover:bg-pink-50 transition-all">Special</button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="product-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                <!-- Products injected by JS -->
+            </div>
+            
+            <!-- Empty state for search -->
+            <div id="no-results" class="hidden text-center py-16 space-y-3">
+                <div class="text-4xl">🔍</div>
+                <h4 class="font-heading font-bold text-lg text-slate-700">Tiada perisa dijumpai</h4>
+                <p class="text-xs text-slate-500">Cuba cari nama perisa lain seperti "Oreo", "Coki" atau "Musang King".</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. EVENT / KENDURI ORDER SECTION -->
+    <section class="py-16 bg-gradient-to-r from-amber-400 to-pink-500 text-slate-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <span class="bg-white/90 text-slate-900 font-extrabold px-4 py-1.5 rounded-full text-xs uppercase tracking-wider shadow">🎉 ORDER UNTUK KENDURI / EVENT?</span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold">Perlukan Banyak Batang Untuk Majlis Anda?</h2>
+            <p class="text-slate-900 text-base sm:text-lg font-medium max-w-2xl mx-auto">
+                Sesuai untuk kenduri kahwin, majlis hari jadi, jamuan sekolah atau sebarang event. Tempah kuantiti besar dengan mudah!
+            </p>
+            <div>
+                <button onclick="openEventModal()" class="bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-base px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105 inline-flex items-center gap-2">
+                    <i class="fa-solid fa-gift text-yellow-400" aria-hidden="true"></i> 🎉 Tempahan Event
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. LOCATION -->
+    <section id="lokasi" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6">
+                    <div class="relative bg-slate-50 p-3 rounded-3xl shadow-xl border-4 border-slate-100 overflow-hidden">
+                        <img src="images/gerai kami pasar guntung.jpg" alt="Lokasi Gerai Aiskrim Chubby Lolly di Pasar Guntung, Pasir Puteh" class="w-full h-80 sm:h-96 object-cover rounded-2xl" onerror="this.onerror=null;this.src='images/musang king.jpg';">
+                        <div class="absolute bottom-6 left-6 right-6 bg-slate-900/80 backdrop-blur-md p-4 rounded-2xl text-white">
+                            <p class="font-heading font-bold text-lg text-yellow-300">Pasar Guntung</p>
+                            <p class="text-xs text-pink-200">Pasir Puteh, Kelantan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-pink-600 font-bold text-sm tracking-wider uppercase bg-pink-100 px-3 py-1 rounded-full">Lokasi Perniagaan</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900">📍 JUMPA KAMI DI PASAR GUNTUNG</h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Singgah gerai kami untuk dapatkan ais krim sejuk segar terus di tapak jualan. Lokasi strategik dan mudah dicari di Pasir Puteh, Kelantan.
+                    </p>
+                    <div class="bg-chubbyCream p-6 rounded-3xl shadow-sm border border-slate-200 space-y-3">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-pink-600 text-xl mt-1" aria-hidden="true"></i>
+                            <div>
+                                <h3 class="font-heading font-bold text-slate-900">Pasar Guntung</h3>
+                                <p class="text-sm text-slate-600">Pasir Puteh, Kelantan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <a href="https://maps.app.goo.gl/9a4NoAzVywCeBf2D9?g_st=ic" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-pink-600 hover:bg-pink-700 text-white font-bold px-8 py-4 rounded-2xl shadow-lg shadow-pink-600/30 transition-all hover:scale-105">
+                            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> 📍 Buka Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16. DELIVERY SECTION -->
+    <section id="delivery" class="py-16 bg-chubbyCream border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <span class="text-pink-600 font-bold text-sm tracking-wider uppercase bg-pink-100 px-3 py-1 rounded-full">Penghantaran</span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900">🚚 DELIVERY</h2>
+            <p class="text-slate-600 text-base max-w-xl mx-auto font-medium">
+                Delivery tersedia untuk kawasan:
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white px-5 py-2.5 rounded-2xl shadow-sm border border-slate-200 font-bold text-slate-800 flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-pink-600" aria-hidden="true"></i> Kelantan
+                </span>
+                <span class="bg-white px-5 py-2.5 rounded-2xl shadow-sm border border-slate-200 font-bold text-slate-800 flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-pink-600" aria-hidden="true"></i> Besut
+                </span>
+            </div>
+            <p class="text-xs text-slate-500 italic">"Kos penghantaran bergantung kepada kawasan."</p>
+            <div class="pt-2">
+                <a href="https://wa.me/601154173760?text=Assalamualaikum,%20saya%20nak%20tanya%20delivery%20Aiskrim%20Chubby%20Lolly%20ke%20kawasan%20saya%20😊" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-8 py-4 rounded-2xl shadow-md transition-all hover:scale-105">
+                    <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i> 💬 Tanya Delivery
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ULASAN / TESTIMONI -->
+    <section id="ulasan" class="py-16 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-pink-600 font-bold text-sm tracking-wider uppercase bg-pink-100 px-3 py-1 rounded-full">Kata Pelanggan</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Ulasan Pelanggan</h2>
+                <p class="text-slate-600 mt-2 font-medium">Apa kata mereka yang sudah cuba Chubby Lolly?</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Testimoni 1 -->
+                <div class="bg-chubbyCream rounded-3xl p-6 border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-1 text-yellow-400 mb-3">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                        "Musang King dia memang power! Rasa durian asli, tak tipu. Anak-anak pun suka sangat. Recommended!"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-pink-200 flex items-center justify-center font-bold text-pink-700">A</div>
+                        <div>
+                            <p class="font-bold text-slate-900 text-sm">Aisyah</p>
+                            <p class="text-xs text-slate-500">Pasir Puteh</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimoni 2 -->
+                <div class="bg-chubbyCream rounded-3xl p-6 border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-1 text-yellow-400 mb-3">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                        "Harga murah tapi rasa premium. Coki dan Oreo best gila. Order delivery pun cepat sampai."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-emerald-200 flex items-center justify-center font-bold text-emerald-700">H</div>
+                        <div>
+                            <p class="font-bold text-slate-900 text-sm">Hakim</p>
+                            <p class="text-xs text-slate-500">Kota Bharu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimoni 3 -->
+                <div class="bg-chubbyCream rounded-3xl p-6 border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-1 text-yellow-400 mb-3">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                        "Tempah untuk majlis kahwin 200 batang, semuanya sejuk dan cantik. Pelanggan pun puji. Terima kasih Chubby Lolly!"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-amber-200 flex items-center justify-center font-bold text-amber-700">S</div>
+                        <div>
+                            <p class="font-bold text-slate-900 text-sm">Siti & Family</p>
+                            <p class="text-xs text-slate-500">Besut</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 19. GALLERY -->
+    <section id="galeri" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-pink-600 font-bold text-sm tracking-wider uppercase bg-pink-100 px-3 py-1 rounded-full">Galeri Visual</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Koleksi Gambar Chubby Lolly</h2>
+                <p class="text-slate-600 mt-2 font-medium">Klik pada gambar untuk paparan penuh.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div onclick="openLightbox('images/coki.jpg', 'Koleksi Perisa')" class="group relative bg-pink-50 rounded-2xl overflow-hidden shadow-md cursor-pointer h-64">
+                    <img src="images/coki.jpg" alt="Koleksi perisa aiskrim Chubby Lolly" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='images/musang king.jpg';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent flex items-end p-4">
+                        <span class="text-white font-heading font-bold text-base">Produk Perisa</span>
+                    </div>
+                </div>
+                <div onclick="openLightbox('images/tuti fruti.jpg', 'Poster Promosi')" class="group relative bg-yellow-50 rounded-2xl overflow-hidden shadow-md cursor-pointer h-64">
+                    <img src="images/tuti fruti.jpg" alt="Poster promosi Aiskrim Chubby Lolly Kelantan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='images/coki.jpg';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent flex items-end p-4">
+                        <span class="text-white font-heading font-bold text-base">Promosi</span>
+                    </div>
+                </div>
+                <div onclick="openLightbox('images/gerai kami pasar guntung.jpg', 'Gerai Pasar Guntung')" class="group relative bg-green-50 rounded-2xl overflow-hidden shadow-md cursor-pointer h-64">
+                    <img src="images/gerai kami pasar guntung.jpg" alt="Gerai Aiskrim Chubby Lolly di Pasar Guntung" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='images/musang king.jpg';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent flex items-end p-4">
+                        <span class="text-white font-heading font-bold text-base">Booth / Gerai</span>
+                    </div>
+                </div>
+                <div onclick="openLightbox('images/musang king.jpg', 'Musang King Best Seller')" class="group relative bg-amber-50 rounded-2xl overflow-hidden shadow-md cursor-pointer h-64">
+                    <img src="images/musang king.jpg" alt="Aiskrim Musang King Chubby Lolly Best Seller" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='images/coki.jpg';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent flex items-end p-4">
+                        <span class="text-white font-heading font-bold text-base">Musang King</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 20. FAQ -->
+    <section class="py-16 bg-chubbyCream border-t border-slate-200">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-pink-600 font-bold text-sm tracking-wider uppercase bg-pink-100 px-3 py-1 rounded-full">Soalan Lazim</span>
+                <h2 class="font-heading text-3xl font-extrabold text-slate-900 mt-3">FAQ</h2>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center text-left font-heading font-bold text-base text-slate-900">
+                        <span>Berapa harga aiskrim?</span>
+                        <i class="fa-solid fa-chevron-down text-pink-600 transition-transform duration-300" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-content hidden pt-3 text-slate-600 text-sm leading-relaxed">
+                        Kebanyakan perisa biasa adalah RM1.00 sahaja. Manakala perisa istimewa Musang King berharga RM1.50 sebatang.
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center text-left font-heading font-bold text-base text-slate-900">
+                        <span>Di mana lokasi gerai?</span>
+                        <i class="fa-solid fa-chevron-down text-pink-600 transition-transform duration-300" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-content hidden pt-3 text-slate-600 text-sm leading-relaxed">
+                        Lokasi kami terletak di Pasar Guntung, Pasir Puteh, Kelantan. Anda boleh klik butang Google Maps untuk panduan arah.
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center text-left font-heading font-bold text-base text-slate-900">
+                        <span>Ada perkhidmatan delivery?</span>
+                        <i class="fa-solid fa-chevron-down text-pink-600 transition-transform duration-300" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-content hidden pt-3 text-slate-600 text-sm leading-relaxed">
+                        Ya, kami ada sediakan delivery untuk kawasan Kelantan dan Besut. Kos penghantaran bergantung pada lokasi anda.
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center text-left font-heading font-bold text-base text-slate-900">
+                        <span>Boleh order untuk kenduri atau event?</span>
+                        <i class="fa-solid fa-chevron-down text-pink-600 transition-transform duration-300" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-content hidden pt-3 text-slate-600 text-sm leading-relaxed">
+                        Ya, sudah tentu! Sila gunakan butang "Tempahan Event" di atas untuk kuantiti pukal bagi majlis anda.
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center text-left font-heading font-bold text-base text-slate-900">
+                        <span>Apakah kaedah bayaran yang diterima?</span>
+                        <i class="fa-solid fa-chevron-down text-pink-600 transition-transform duration-300" aria-hidden="true"></i>
+                    </button>
+                    <div class="faq-content hidden pt-3 text-slate-600 text-sm leading-relaxed">
+                        Kami terima bayaran tunai, QR Pay, transfer bank dan e-wallet (seperti Touch 'n Go, GrabPay, dll).
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div class="space-y-4">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-pink-500 to-yellow-400 flex items-center justify-center text-white text-lg">
+                        🍦
+                    </div>
+                    <span class="font-heading text-lg font-bold text-white">AISKRIM CHUBBY LOLLY KELANTAN</span>
+                </div>
+                <p class="text-sm italic">"Sejuk-sejuk manis, sekali rasa mesti nak lagi!"</p>
+                <!-- Social Media -->
+                <div class="flex gap-3 pt-2">
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-pink-600 flex items-center justify-center text-white transition-colors" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-blue-600 flex items-center justify-center text-white transition-colors" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/601154173760" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-emerald-500 flex items-center justify-center text-white transition-colors" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="space-y-2">
+                <h4 class="font-heading font-bold text-white text-base mb-2">Lokasi & Hubungi</h4>
+                <p class="text-sm"><i class="fa-solid fa-location-dot text-pink-500 mr-2" aria-hidden="true"></i> Pasar Guntung, Pasir Puteh, Kelantan</p>
+                <p class="text-sm"><i class="fa-brands fa-whatsapp text-emerald-400 mr-2" aria-hidden="true"></i> 011-54173760</p>
+                <p class="text-sm"><i class="fa-solid fa-clock text-yellow-400 mr-2" aria-hidden="true"></i> 10:00 pagi – 10:00 malam</p>
+            </div>
+            <div class="space-y-3">
+                <h4 class="font-heading font-bold text-white text-base mb-2">Pantas</h4>
+                <div class="flex flex-wrap gap-2">
+                    <a href="https://wa.me/601154173760?text=Assalamualaikum,%20saya%20nak%20order%20ais%20krim%20😊" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors inline-flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp
+                    </a>
+                    <a href="https://maps.app.goo.gl/9a4NoAzVywCeBf2D9?g_st=ic" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors inline-flex items-center gap-2">
+                        <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            &copy; 2026 Aiskrim Chubby Lolly Kelantan. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- 17. MOBILE BOTTOM NAVIGATION -->
+    <nav aria-label="Navigasi Bawah Mudah Alih" class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 z-40 px-4 py-2 flex justify-around items-center shadow-lg">
+        <a href="#" class="flex flex-col items-center text-slate-600 hover:text-pink-600 text-xs font-bold py-1">
+            <i class="fa-solid fa-house text-lg mb-0.5" aria-hidden="true"></i>
+            <span>Home</span>
+        </a>
+        <a href="#perisa" class="flex flex-col items-center text-slate-600 hover:text-pink-600 text-xs font-bold py-1">
+            <i class="fa-solid fa-ice-cream text-lg mb-0.5" aria-hidden="true"></i>
+            <span>Perisa</span>
+        </a>
+        <button onclick="openCartModal()" class="relative flex flex-col items-center text-slate-600 hover:text-pink-600 text-xs font-bold py-1 focus:outline-none">
+            <i class="fa-solid fa-cart-shopping text-lg mb-0.5" aria-hidden="true"></i>
+            <span>Troli</span>
+            <span id="mobile-cart-badge" class="absolute -top-1 right-1 bg-pink-600 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-extrabold shadow">0</span>
+        </button>
+        <a href="#lokasi" class="flex flex-col items-center text-slate-600 hover:text-pink-600 text-xs font-bold py-1">
+            <i class="fa-solid fa-location-dot text-lg mb-0.5" aria-hidden="true"></i>
+            <span>Lokasi</span>
+        </a>
+        <a href="https://wa.me/601154173760?text=Assalamualaikum,%20saya%20nak%20tanya%20pasal%20Aiskrim%20Chubby%20Lolly%20😊" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center text-emerald-600 text-xs font-bold py-1">
+            <i class="fa-brands fa-whatsapp text-lg mb-0.5" aria-hidden="true"></i>
+            <span>WhatsApp</span>
+        </a>
+    </nav>
+
+    <!-- 18. FLOATING WHATSAPP -->
+    <div class="fixed bottom-20 right-4 sm:bottom-6 sm:right-6 z-30 hidden sm:block">
+        <a href="https://wa.me/601154173760?text=Assalamualaikum,%20saya%20nak%20order%20Aiskrim%20Chubby%20Lolly%20😊" target="_blank" rel="noopener noreferrer" aria-label="Order melalui WhatsApp" class="bg-emerald-500 hover:bg-emerald-600 text-white px-5 py-3.5 rounded-full shadow-2xl flex items-center gap-3 font-bold text-sm pulse-whatsapp transition-all hover:scale-105">
+            <i class="fa-brands fa-whatsapp text-2xl" aria-hidden="true"></i>
+            <span>Order Sekarang</span>
+        </a>
+    </div>
+
+    <!-- CART MODAL & CHECKOUT FLOW -->
+    <div id="cart-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex justify-end transition-opacity" onclick="handleOutsideClick(event, 'cart-modal')">
+        <div class="bg-white w-full max-w-md h-full shadow-2xl flex flex-col transform transition-transform duration-300">
+            <!-- Modal Header -->
+            <div class="p-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-cart-shopping text-pink-600 text-lg" aria-hidden="true"></i>
+                    <h3 class="font-heading font-bold text-lg text-slate-900" id="cart-modal-title">Troli Pesanan Anda</h3>
+                </div>
+                <button onclick="toggleCartModal()" aria-label="Tutup Troli" class="text-slate-400 hover:text-slate-700 p-2">
+                    <i class="fa-solid fa-xmark text-xl" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <!-- Modal Content (Changes dynamically between Cart View & Checkout Form View) -->
+            <div id="cart-modal-body" class="flex-1 overflow-y-auto p-5 space-y-4">
+                <!-- Injected via JS -->
+            </div>
+
+            <!-- Modal Footer -->
+            <div id="cart-modal-footer" class="p-5 border-t border-slate-200 bg-slate-50 space-y-3">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div id="product-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4" onclick="handleOutsideClick(event, 'product-modal')">
+        <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl overflow-hidden transform transition-all">
+            <div class="relative h-56 bg-pink-100">
+                <img id="modal-img" src="" alt="Gambar perisa aiskrim" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='images/coki.jpg';">
+                <button onclick="closeProductModal()" aria-label="Tutup Modal" class="absolute top-4 right-4 bg-white/80 hover:bg-white text-slate-800 w-9 h-9 rounded-full flex items-center justify-center shadow">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-4">
+                <div>
+                    <span id="modal-category" class="bg-pink-100 text-pink-600 text-xs font-bold px-3 py-1 rounded-full">Perisa Asli</span>
+                    <h3 id="modal-title" class="font-heading font-extrabold text-2xl text-slate-900 mt-2">Nama Perisa</h3>
+                    <p id="modal-price" class="font-heading font-extrabold text-pink-600 text-xl mt-1">RM 1.00</p>
+                </div>
+                <p id="modal-desc" class="text-sm text-slate-600">Aiskrim batang sejuk manis buatan tempatan yang sangat memikat selera.</p>
+                
+                <!-- Preset Quantity buttons -->
+                <div class="space-y-2 pt-2">
+                    <span class="text-xs font-bold text-slate-400">Pilih Kuantiti Pantas:</span>
+                    <div class="flex gap-2">
+                        <button onclick="setModalQty(1)" class="preset-q-btn flex-1 bg-slate-100 hover:bg-pink-100 hover:text-pink-600 py-2 rounded-xl text-xs font-bold transition-all">1</button>
+                        <button onclick="setModalQty(5)" class="preset-q-btn flex-1 bg-slate-100 hover:bg-pink-100 hover:text-pink-600 py-2 rounded-xl text-xs font-bold transition-all">5</button>
+                        <button onclick="setModalQty(10)" class="preset-q-btn flex-1 bg-slate-100 hover:bg-pink-100 hover:text-pink-600 py-2 rounded-xl text-xs font-bold transition-all">10</button>
+                        <button onclick="setModalQty(20)" class="preset-q-btn flex-1 bg-slate-100 hover:bg-pink-100 hover:text-pink-600 py-2 rounded-xl text-xs font-bold transition-all">20</button>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                    <div class="flex items-center gap-3 bg-slate-100 px-4 py-2 rounded-xl">
+                        <button onclick="adjustModalQty(-1)" aria-label="Kurangkan kuantiti" class="text-slate-600 hover:text-slate-900 font-bold px-2">-</button>
+                        <span id="modal-qty" class="font-bold text-slate-900 w-6 text-center">1</span>
+                        <button onclick="adjustModalQty(1)" aria-label="Tambahkan kuantiti" class="text-slate-600 hover:text-slate-900 font-bold px-2">+</button>
+                    </div>
+                    <button onclick="addProductFromModal()" class="bg-pink-600 hover:bg-pink-700 text-white font-bold px-6 py-3 rounded-xl shadow-md transition-all">
+                        Tambah ke Troli
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EVENT / KENDURI TEMPAHAN MODAL -->
+    <div id="event-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4" onclick="handleOutsideClick(event, 'event-modal')">
+        <div class="bg-white w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden max-h-[90vh] overflow-y-auto">
+            <div class="p-6 border-b border-slate-200 bg-amber-50 flex items-center justify-between">
+                <div>
+                    <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">Tempahan Pukal</span>
+                    <h3 class="font-heading font-extrabold text-xl text-slate-900 mt-1">Tempahan Kenduri / Event 🎉</h3>
+                </div>
+                <button onclick="closeEventModal()" aria-label="Tutup" class="text-slate-400 hover:text-slate-700 p-2">
+                    <i class="fa-solid fa-xmark text-xl" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-5">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Anggaran Jumlah Batang</label>
+                    <div class="grid grid-cols-4 gap-2">
+                        <button type="button" onclick="selectEventQty(50, this)" class="event-qty-btn bg-slate-100 hover:bg-amber-100 py-3 rounded-xl font-bold text-sm border border-slate-200 transition-all">50</button>
+                        <button type="button" onclick="selectEventQty(100, this)" class="event-qty-btn bg-slate-100 hover:bg-amber-100 py-3 rounded-xl font-bold text-sm border border-slate-200 transition-all">100</button>
+                        <button type="button" onclick="selectEventQty(200, this)" class="event-qty-btn bg-slate-100 hover:bg-amber-100 py-3 rounded-xl font-bold text-sm border border-slate-200 transition-all">200</button>
+                        <button type="button" onclick="selectEventQty(500, this)" class="event-qty-btn bg-slate-100 hover:bg-amber-100 py-3 rounded-xl font-bold text-sm border border-slate-200 transition-all">500+</button>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Pilihan Perisa</label>
+                    <div class="grid grid-cols-2 gap-3">
+                        <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer">
+                            <input type="radio" name="event_flavor" value="Campur perisa" checked class="text-pink-600 focus:ring-pink-500">
+                            <span class="text-sm font-bold text-slate-800">Campur Perisa</span>
+                        </label>
+                        <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer">
+                            <input type="radio" name="event_flavor" value="Perisa tertentu" class="text-pink-600 focus:ring-pink-500">
+                            <span class="text-sm font-bold text-slate-800">Perisa Tertentu</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Cara Terima</label>
+                    <div class="grid grid-cols-2 gap-3">
+                        <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer">
+                            <input type="radio" name="event_method" value="Pickup" checked class="text-pink-600 focus:ring-pink-500">
+                            <span class="text-sm font-bold text-slate-800">Pickup</span>
+                        </label>
+                        <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer">
+                            <input type="radio" name="event_method" value="Delivery" class="text-pink-600 focus:ring-pink-500">
+                            <span class="text-sm font-bold text-slate-800">Delivery</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="space-y-3 pt-2">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nama Anda / Nama Majlis</label>
+                        <input type="text" id="event-name" placeholder="Contoh: En. Ahmad (Majlis Perkahwinan)" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">No. Telefon WhatsApp</label>
+                        <input type="tel" id="event-phone" placeholder="Contoh: 01154173760" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    </div>
+                </div>
+
+                <button onclick="submitEventWhatsApp()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 transition-all">
+                    <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i> WhatsApp Untuk Tempahan
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex items-center justify-center p-4" onclick="closeLightbox()">
+        <div class="relative max-w-4xl max-h-[90vh]" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="Paparan penuh gambar galeri" class="max-w-full max-h-[80vh] rounded-2xl shadow-2xl object-contain">
+            <p id="lightbox-caption" class="text-white text-center font-heading font-bold text-lg mt-4"></p>
+            <button onclick="closeLightbox()" aria-label="Tutup Lightbox" class="absolute -top-12 right-0 text-white text-2xl hover:text-pink-400">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-24 right-6 z-50 bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-lg" aria-hidden="true"></i>
+        <span id="toast-msg" class="text-sm font-bold">Item telah ditambah ke troli</span>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Exact 18 Products matched with images.zip
+        const products = [
+            { id: 1, name: "Musang King", price: 1.50, category: "Special", desc: "Dibuat menggunakan durian Musang King sebenar.", image: "images/musang king.jpg", isBestSeller: true },
+            { id: 2, name: "Coki", price: 1.00, category: "Coklat", desc: "Rasa coklat manis berkrim kesukaan ramai.", image: "images/coki.jpg" },
+            { id: 3, name: "Megnum", price: 1.00, category: "Coklat", desc: "Coklat kaya dengan salutan berkrim.", image: "images/megnum.jpg" },
+            { id: 4, name: "Tuti Fruti", price: 1.00, category: "Buah", desc: "Campuran buah-buahan segar warna-warni.", image: "images/tuti fruti.jpg" },
+            { id: 5, name: "Mango Milky", price: 1.00, category: "Milky", desc: "Mangga manis diadun bersama susu segar.", image: "images/mango milky.jpg" },
+            { id: 6, name: "GreenTea", price: 1.00, category: "Special", desc: "Teh hijau Jepun wangi dan menyegarkan.", image: "images/green tea - Copy.jpg" },
+            { id: 7, name: "Oreo", price: 1.00, category: "Coklat", desc: "Serpihan biskut Oreo rangup dalam susu.", image: "images/oreo - Copy.jpg" },
+            { id: 8, name: "Peanut Choc", price: 1.00, category: "Coklat", desc: "Kacang tanah rangup dipadankan dengan coklat.", image: "images/peanut choc - Copy.jpg" },
+            { id: 9, name: "MixBerries", price: 1.00, category: "Buah", desc: "Kombinasi beri masam manis yang menyegarkan.", image: "images/mix berry - Copy.jpg" },
+            { id: 10, name: "Stroberi Cheese", price: 1.00, category: "Milky", desc: "Strawberi manis berpadu dengan keju lemak.", image: "images/stroberi cheese.jpg" },
+            { id: 11, name: "Bluemint", price: 1.00, category: "Masam & Fresh", desc: "Pudina sejuk menyegarkan tekak.", image: "images/bluemint.jpg" },
+            { id: 12, name: "Solero Lime", price: 1.00, category: "Masam & Fresh", desc: "Limau masam manis penyejuk panas.", image: "images/solero lime - Copy.jpg" },
+            { id: 13, name: "Coklat", price: 1.00, category: "Coklat", desc: "Coklat klasik kegemaran sepanjang zaman.", image: "images/coklat.jpg" },
+            { id: 14, name: "C Machiato", price: 1.00, category: "Milky", desc: "Kopi macchiato berlemak manis.", image: "images/c machiato.jpg" },
+            { id: 15, name: "Stroberi Milky", price: 1.00, category: "Milky", desc: "Strawberi berkrim susu segar.", image: "images/stroberi milky.jpg" },
+            { id: 16, name: "Kiwi Milky", price: 1.00, category: "Milky", desc: "Buah kiwi masam manis bersama susu.", image: "images/kiwi milky.jpg" },
+            { id: 17, name: "Asamboi", price: 1.00, category: "Masam & Fresh", desc: "Asamboi masam masin penambat selera.", image: "images/asamboi.jpg" },
+            { id: 18, name: "CheezyRedVelvet", price: 1.00, category: "Special", desc: "Kek red velvet berkeju dalam bentuk aiskrim.", image: "images/cheezyRedVelvet.jpg" }
+        ];
+
+        // App States
+        let cart = JSON.parse(localStorage.getItem('chubby_kelantan_cart')) || [];
+        let currentCategory = 'Semua';
+        let searchQuery = '';
+        let currentModalProduct = null;
+        let modalQty = 1;
+        let selectedEventQtyValue = 50;
+
+        // Init on DOM Load
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            updateCartUI();
+
+            // Mobile menu toggle
+            const menuBtn = document.getElementById('menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+                mobileMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+                });
+            }
+
+            // Keyboard Escape listener
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeProductModal();
+                    closeLightbox();
+                    closeEventModal();
+                    document.getElementById('cart-modal').classList.add('hidden');
+                }
+            });
+        });
+
+        // Filter & Search Logic
+        function setCategoryFilter(category) {
+            currentCategory = category;
+            
+            // Update button styles
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.innerText.trim() === category) {
+                    btn.className = "filter-btn active-filter bg-pink-600 text-white px-5 py-2 rounded-xl text-xs font-bold shadow transition-all";
+                } else {
+                    btn.className = "filter-btn bg-white text-slate-700 border border-slate-200 px-5 py-2 rounded-xl text-xs font-bold shadow-sm hover:bg-pink-50 transition-all";
+                }
+            });
+
+            renderProducts();
+        }
+
+        function filterByCategory(category) {
+            setCategoryFilter(category);
+            const perisaSection = document.getElementById('perisa');
+            if (perisaSection) {
+                perisaSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function handleSearchAndFilter() {
+            searchQuery = document.getElementById('search-input').value.toLowerCase().trim();
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            const noResults = document.getElementById('no-results');
+
+            let filtered = products.filter(p => {
+                const matchCategory = (currentCategory === 'Semua' || p.category === currentCategory);
+                const matchSearch = p.name.toLowerCase().includes(searchQuery) || p.desc.toLowerCase().includes(searchQuery);
+                return matchCategory && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                noResults.classList.remove('hidden');
+                return;
+            }
+
+            noResults.classList.add('hidden');
+
+            grid.innerHTML = filtered.map(p => {
+                const inCart = cart.find(item => item.id === p.id);
+                return `
+                    <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 flex flex-col justify-between hover:shadow-md transition-shadow">
+                        <div>
+                            <div class="relative h-36 rounded-xl overflow-hidden bg-pink-50 mb-3 cursor-pointer" onclick="openProductModal(${p.id})">
+                                <img src="${p.image}" alt="${p.name} - Aiskrim Chubby Lolly" class="w-full h-full object-cover hover:scale-105 transition-transform" onerror="this.onerror=null;this.src='images/coki.jpg';">
+                                ${p.isBestSeller ? '<span class="absolute top-2 right-2 bg-yellow-400 text-slate-900 text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow">👑 Best Seller</span>' : ''}
+                            </div>
+                            <span class="text-[10px] font-bold text-pink-600 bg-pink-50 px-2 py-0.5 rounded-full">${p.category}</span>
+                            <h4 class="font-heading font-bold text-base text-slate-900 mt-1 cursor-pointer" onclick="openProductModal(${p.id})">${p.name}</h4>
+                            <p class="text-xs text-slate-500 mt-0.5 line-clamp-1">${p.desc}</p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                            <span class="font-heading font-extrabold text-pink-600 text-base">RM ${p.price.toFixed(2)}</span>
+                            ${inCart ? `
+                                <div class="flex items-center bg-pink-50 border border-pink-200 px-2.5 py-1 rounded-xl text-xs font-bold gap-2">
+                                    <button onclick="updateCartItemQty(${p.id}, -1)" aria-label="Kurangkan" class="text-pink-600 hover:text-pink-800 font-bold px-1">-</button>
+                                    <span class="text-slate-900">${inCart.qty}</span>
+                                    <button onclick="updateCartItemQty(${p.id}, 1)" aria-label="Tambah" class="text-pink-600 hover:text-pink-800 font-bold px-1">+</button>
+                                </div>
+                            ` : `
+                                <button onclick="addToCartDirect(${p.id})" class="bg-emerald-500 hover:bg-emerald-600 text-white px-3.5 py-2 rounded-xl text-xs font-bold shadow transition-all flex items-center gap-1">
+                                    <i class="fa-solid fa-plus" aria-hidden="true"></i> Tambah
+                                </button>
+                            `}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Product Modal Logic
+        function openProductModal(id) {
+            currentModalProduct = products.find(p => p.id === id);
+            modalQty = 1;
+            if (!currentModalProduct) return;
+
+            document.getElementById('modal-img').src = currentModalProduct.image;
+            document.getElementById('modal-img').alt = currentModalProduct.name + ' - Aiskrim Chubby Lolly';
+            document.getElementById('modal-category').innerText = currentModalProduct.category;
+            document.getElementById('modal-title').innerText = currentModalProduct.name;
+            document.getElementById('modal-price').innerText = `RM ${currentModalProduct.price.toFixed(2)}`;
+            document.getElementById('modal-desc').innerText = currentModalProduct.desc;
+            document.getElementById('modal-qty').innerText = modalQty;
+
+            document.getElementById('product-modal').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            document.getElementById('product-modal').classList.add('hidden');
+        }
+
+        function adjustModalQty(val) {
+            modalQty += val;
+            if (modalQty < 1) modalQty = 1;
+            document.getElementById('modal-qty').innerText = modalQty;
+        }
+
+        function setModalQty(q) {
+            modalQty = q;
+            document.getElementById('modal-qty').innerText = modalQty;
+        }
+
+        function addProductFromModal() {
+            if (!currentModalProduct) return;
+            addToCart(currentModalProduct.id, modalQty);
+            closeProductModal();
+        }
+
+        function addToCartDirect(id) {
+            addToCart(id, 1);
+        }
+
+        function addMusangKingToCart() {
+            addToCart(1, 1);
+        }
+
+        // Cart Management & LocalStorage Persistence
+        function addToCart(id, qty) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            const existing = cart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += qty;
+            } else {
+                cart.push({ id: product.id, name: product.name, price: product.price, image: product.image, qty: qty });
+            }
+
+            saveCart();
+            updateCartUI();
+            renderProducts();
+            showToast(`✓ ${product.name} telah ditambah ke troli`);
+        }
+
+        function updateCartItemQty(id, change) {
+            const item = cart.find(i => i.id === id);
+            if (!item) return;
+
+            item.qty += change;
+            if (item.qty <= 0) {
+                removeCartItem(id);
+                return;
+            }
+
+            saveCart();
+            updateCartUI();
+            renderProducts();
+        }
+
+        function removeCartItem(id) {
+            cart = cart.filter(i => i.id !== id);
+            saveCart();
+            updateCartUI();
+            renderProducts();
+        }
+
+        function saveCart() {
+            localStorage.setItem('chubby_kelantan_cart', JSON.stringify(cart));
+        }
+
+        function updateCartUI() {
+            const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+            
+            // Badges
+            document.getElementById('cart-badge').innerText = totalCount;
+            const mobileBadge = document.getElementById('mobile-cart-badge');
+            if (mobileBadge) mobileBadge.innerText = totalCount;
+
+            // Render Cart Modal View
+            renderCartModalContent();
+        }
+
+        function openCartModal() {
+            renderCartModalContent();
+            document.getElementById('cart-modal').classList.remove('hidden');
+        }
+
+        function toggleCartModal() {
+            const modal = document.getElementById('cart-modal');
+            modal.classList.toggle('hidden');
+        }
+
+        function handleOutsideClick(event, modalId) {
+            if (event.target.id === modalId) {
+                if (modalId === 'cart-modal') toggleCartModal();
+                if (modalId === 'product-modal') closeProductModal();
+                if (modalId === 'event-modal') closeEventModal();
+            }
+        }
+
+        // Render Cart Drawer / Checkout Flow inside Modal
+        function renderCartModalContent() {
+            const body = document.getElementById('cart-modal-body');
+            const footer = document.getElementById('cart-modal-footer');
+            const title = document.getElementById('cart-modal-title');
+
+            if (cart.length === 0) {
+                title.innerText = "Troli Pesanan Anda";
+                body.innerHTML = `
+                    <div class="text-center py-16 text-slate-400 space-y-3">
+                        <i class="fa-solid fa-cart-shopping text-5xl mb-2" aria-hidden="true"></i>
+                        <p class="font-bold text-slate-700 text-lg">Troli anda masih kosong</p>
+                        <p class="text-xs text-slate-500">Jom pilih perisa kegemaran anda sekarang!</p>
+                        <div class="pt-4">
+                            <button onclick="toggleCartModal()" class="bg-pink-600 text-white px-6 py-2.5 rounded-xl text-xs font-bold shadow">Pilih Perisa</button>
+                        </div>
+                    </div>
+                `;
+                footer.innerHTML = '';
+                return;
+            }
+
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            title.innerText = "Pesanan Anda";
+
+            body.innerHTML = `
+                <div class="space-y-3">
+                    ${cart.map(item => `
+                        <div class="flex items-center justify-between bg-slate-50 p-3 rounded-2xl border border-slate-200">
+                            <div class="flex items-center gap-3">
+                                <img src="${item.image}" alt="${item.name}" class="w-12 h-12 rounded-xl object-cover" onerror="this.onerror=null;this.src='images/coki.jpg';">
+                                <div>
+                                    <h4 class="font-heading font-bold text-sm text-slate-900">${item.name}</h4>
+                                    <p class="text-xs text-pink-600 font-bold">RM ${item.price.toFixed(2)}</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center bg-white border border-slate-200 px-2 py-1 rounded-xl text-xs font-bold gap-2">
+                                    <button onclick="updateCartItemQty(${item.id}, -1)" aria-label="Kurangkan" class="text-slate-600 hover:text-slate-900 px-1">-</button>
+                                    <span>${item.qty}</span>
+                                    <button onclick="updateCartItemQty(${item.id}, 1)" aria-label="Tambah" class="text-slate-600 hover:text-slate-900 px-1">+</button>
+                                </div>
+                                <button onclick="removeCartItem(${item.id})" aria-label="Buang" class="text-red-400 hover:text-red-600 p-1">
+                                    <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+
+                <div class="pt-4 border-t border-slate-200 space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Cara Terima Pesanan</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer">
+                                <input type="radio" name="order_type" value="Pickup" checked onchange="toggleOrderTypeFields()" class="text-pink-600 focus:ring-pink-500">
+                                <span class="text-sm font-bold text-slate-800">Pickup</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer">
+                                <input type="radio" name="order_type" value="Delivery" onchange="toggleOrderTypeFields()" class="text-pink-600 focus:ring-pink-500">
+                                <span class="text-sm font-bold text-slate-800">Delivery</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div id="pickup-info" class="bg-pink-50 border border-pink-100 p-4 rounded-2xl text-xs text-slate-700 space-y-1">
+                        <p class="font-bold text-pink-700">📍 Pickup di:</p>
+                        <p>Pasar Guntung, Pasir Puteh, Kelantan</p>
+                    </div>
+
+                    <div id="delivery-info" class="bg-blue-50 border border-blue-100 p-4 rounded-2xl text-xs text-slate-700 space-y-1 hidden">
+                        <p class="font-bold text-blue-700">🚚 Delivery tersedia:</p>
+                        <p>Kelantan & Besut (Kos delivery bergantung pada kawasan)</p>
+                    </div>
+
+                    <div class="space-y-3 pt-2">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Nama Anda *</label>
+                            <input type="text" id="customer-name" placeholder="Contoh: Siti Aisyah" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">No. Telefon *</label>
+                            <input type="tel" id="customer-phone" placeholder="Contoh: 01154173760" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        </div>
+                        <div id="field-kawasan" class="hidden">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Kawasan *</label>
+                            <input type="text" id="customer-kawasan" placeholder="Contoh: Pasir Puteh / Kota Bharu / Besut" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        </div>
+                        <div id="field-alamat" class="hidden">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Alamat Penuh *</label>
+                            <textarea id="customer-alamat" rows="2" placeholder="Masukkan alamat penghantaran lengkap" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            footer.innerHTML = `
+                <div class="space-y-2">
+                    <div class="flex justify-between items-center text-xs text-slate-600 font-medium">
+                        <span>Jumlah item: ${totalQty} batang</span>
+                        <span>Jumlah produk: <strong class="text-slate-900 text-sm">RM ${totalPrice.toFixed(2)}</strong></span>
+                    </div>
+                    <p class="text-[11px] text-slate-500 italic">* Kos penghantaran bergantung pada kawasan.</p>
+                </div>
+                <button onclick="checkoutWhatsApp()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 transition-all text-base">
+                    <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i> Hantar Order ke WhatsApp
+                </button>
+            `;
+        }
+
+        function toggleOrderTypeFields() {
+            const orderType = document.querySelector('input[name="order_type"]:checked').value;
+            const pickupInfo = document.getElementById('pickup-info');
+            const deliveryInfo = document.getElementById('delivery-info');
+            const fieldKawasan = document.getElementById('field-kawasan');
+            const fieldAlamat = document.getElementById('field-alamat');
+
+            if (orderType === 'Delivery') {
+                pickupInfo.classList.add('hidden');
+                deliveryInfo.classList.remove('hidden');
+                fieldKawasan.classList.remove('hidden');
+                fieldAlamat.classList.remove('hidden');
+            } else {
+                pickupInfo.classList.remove('hidden');
+                deliveryInfo.classList.add('hidden');
+                fieldKawasan.classList.add('hidden');
+                fieldAlamat.classList.add('hidden');
+            }
+        }
+
+        // WhatsApp Checkout Flow
+        function checkoutWhatsApp() {
+            const name = document.getElementById('customer-name').value.trim();
+            const phone = document.getElementById('customer-phone').value.trim();
+            const orderType = document.querySelector('input[name="order_type"]:checked').value;
+            const kawasan = document.getElementById('customer-kawasan') ? document.getElementById('customer-kawasan').value.trim() : '';
+            const alamat = document.getElementById('customer-alamat') ? document.getElementById('customer-alamat').value.trim() : '';
+
+            if (!name || !phone) {
+                alert("Sila masukkan Nama dan No. Telefon anda.");
+                return;
+            }
+
+            if (orderType === 'Delivery' && (!kawasan || !alamat)) {
+                alert("Sila lengkapkan maklumat Kawasan dan Alamat untuk penghantaran.");
+                return;
+            }
+
+            let message = "Assalamualaikum Chubby Lolly 😊\n\nSaya nak buat pesanan:\n\n";
+            let subtotal = 0;
+
+            cart.forEach(item => {
+                let itemTotal = item.price * item.qty;
+                subtotal += itemTotal;
+                let iconEmoji = item.name.toLowerCase().includes('musang') ? '👑' : (item.name.toLowerCase().includes('coki') ? '🍫' : '🍦');
+                message += `${iconEmoji} ${item.name} × ${item.qty} = RM${itemTotal.toFixed(2)}\n`;
+            });
+
+            message += `\nJumlah produk: RM${subtotal.toFixed(2)}\n\nNama: ${name}\nNo. Telefon: ${phone}\nJenis order: ${orderType}\n`;
+
+            if (orderType === 'Delivery') {
+                message += `Kawasan: ${kawasan}\nAlamat: ${alamat}\n`;
+                message += `\nMohon confirm availability & kos delivery 😊\n\nTerima kasih!`;
+            } else {
+                message += `Kawasan: Pasar Guntung, Pasir Puteh\nPilihan pickup/delivery: Pickup di gerai\n\nMohon confirm availability 😊\n\nTerima kasih!`;
+            }
+
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/601154173760?text=${encodedMessage}`;
+
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Event Modal Logic
+        function openEventModal() {
+            document.getElementById('event-modal').classList.remove('hidden');
+        }
+
+        function closeEventModal() {
+            document.getElementById('event-modal').classList.add('hidden');
+        }
+
+        function selectEventQty(qty, btn) {
+            selectedEventQtyValue = qty;
+            document.querySelectorAll('.event-qty-btn').forEach(b => {
+                b.className = "event-qty-btn bg-slate-100 hover:bg-amber-100 py-3 rounded-xl font-bold text-sm border border-slate-200 transition-all";
+            });
+            btn.className = "event-qty-btn bg-amber-400 text-slate-900 py-3 rounded-xl font-bold text-sm border border-amber-500 shadow transition-all";
+        }
+
+        function submitEventWhatsApp() {
+            const name = document.getElementById('event-name').value.trim();
+            const phone = document.getElementById('event-phone').value.trim();
+            const flavor = document.querySelector('input[name="event_flavor"]:checked').value;
+            const method = document.querySelector('input[name="event_method"]:checked').value;
+
+            if (!name || !phone) {
+                alert("Sila masukkan nama dan no. telefon anda.");
+                return;
+            }
+
+            let message = `Assalamualaikum Chubby Lolly 😊\n\nSaya nak buat tempahan untuk kenduri / event:\n\n- Anggaran jumlah: ${selectedEventQtyValue} batang\n- Pilihan perisa: ${flavor}\n- Cara: ${method}\n\nNama: ${name}\nNo. Telefon: ${phone}\n\nMohon perbincangan lanjut untuk tempahan ini. Terima kasih!`;
+
+            const encodedMessage = encodeURIComponent(message);
+            window.open(`https://wa.me/601154173760?text=${encodedMessage}`, '_blank');
+            closeEventModal();
+        }
+
+        // Lightbox Gallery
+        function openLightbox(imgSrc, caption) {
+            document.getElementById('lightbox-img').src = imgSrc;
+            document.getElementById('lightbox-caption').innerText = caption;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        // FAQ Toggle
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Toast Notification
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').innerText = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
